@@ -1,0 +1,17 @@
+[package]
+name = "dropper-ebpf"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+dropper-common = { path = "../dropper-common" }
+
+aya-ebpf = { workspace = true }
+aya-log-ebpf = { workspace = true }
+
+[build-dependencies]
+which = { workspace = true }
+
+[[bin]]
+name = "dropper"
+path = "src/main.rs"
